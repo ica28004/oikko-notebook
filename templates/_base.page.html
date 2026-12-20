@@ -43,6 +43,10 @@
   <!-- メインコンテンツセクション: 各ページ固有のコンテンツがここに表示されます -->
   <main class="washi-box px-4 py-12">
     <div class="max-w-4xl mx-auto bg-white rounded-3xl p-6 shadow-lg">
+      <!-- 続きの置き場所(oikko.com)への案内。全ページの頭に出ます -->
+      <p class="next-notice">
+        📝 {% block notice %}{% endblock %}このノートの続きは <a href="https://www.oikko.com/">oikko.com</a> でやっています。
+      </p>
       <!-- このブロックが、記事本文などの子テンプレートのメインコンテンツに置き換えられます -->
       {% block content %}{% endblock %}
     </div>
