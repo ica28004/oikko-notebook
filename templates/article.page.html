@@ -7,6 +7,7 @@
 {% extends "_base.page.html" %}
 
 <!-- ベーステンプレートのcontentブロックをこの内容で上書きします -->
+{% block notice %}{% if date and date|string < "2026" %}2025年に書いた記事です。{% endif %}{% endblock %}
 {% block content %}
 
   <!-- アイキャッチ画像（任意） -->
@@ -29,5 +30,15 @@
   <div class="prose lg:prose-xl max-w-none">
     {{ content | safe }}
   </div>
+
+  <!-- 記事の終わりの案内 -->
+  <aside class="next-box">
+    <p class="next-box-title">☕ 続きは oikko.com で</p>
+    <ul>
+      <li><a href="https://www.oikko.com/lab/logguard/01/">月130円のサーバーを、AI と守る</a></li>
+      <li><a href="https://www.oikko.com/lab/zero-yen-short/01/">追加0円で、ショート動画を作る</a></li>
+      <li><a href="https://www.oikko.com/lab/walkable-top/01/">歩けるトップページを CSS で作る</a></li>
+    </ul>
+  </aside>
 
 {% endblock %}

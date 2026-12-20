@@ -65,6 +65,10 @@
   <!-- メインコンテンツセクション: 各ページ固有のコンテンツがここに表示されます -->
   <main class="washi-box px-4 py-12">
     <div class="max-w-4xl mx-auto bg-white rounded-3xl p-6 shadow-lg">
+      <!-- 続きの置き場所(oikko.com)への案内。全ページの頭に出ます -->
+      <p class="next-notice">
+        📝 このノートの続きは <a href="https://www.oikko.com/">oikko.com</a> でやっています。
+      </p>
       <!-- このブロックが、記事本文などの子テンプレートのメインコンテンツに置き換えられます -->
       
 
@@ -75,6 +79,18 @@
     <h2>📚 記事一覧</h2>
     <ul>
       <!-- ビルドスクリプトから渡された記事リストをループ処理し、各記事の情報をリストアイテムとして出力します -->
+      
+        <li>
+          <div class="leading-tight">
+            <!-- 記事の投稿日を表示します -->
+            <span class="block text-base text-gray-500">2026-12-20</span>
+            <!-- 記事ページへのリンクを設定します -->
+            <a href="articles/007-recycle.html">
+              <!-- 記事のタイトルを表示します -->
+              ステップ７：1年半ぶりに帰ってきたら、検索で本体に勝っていた
+            </a>
+          </div>
+        </li>
       
         <li>
           <div class="leading-tight">

@@ -142,3 +142,34 @@ pre {
 code {
   font-family: Consolas, 'Courier New', Courier, monospace; /* プログラミング向けのフォントを指定 */
 }
+
+/* --- oikko.com への案内 --- */
+/* ページの頭の1行と、記事の終わりの箱です */
+.next-notice {
+  background-color: #f5f3ea;
+  border-left: 4px solid #264653;
+  border-radius: 0.25rem;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+}
+.next-box {
+  background-color: #f5f3ea;
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin-top: 2.5rem;
+}
+.next-box-title {
+  font-weight: bold;
+  color: #264653;
+  margin-bottom: 0.5rem;
+}
+.next-box li {
+  padding: 0.3rem 0;
+}
+.next-notice a,
+.next-box a {
+  color: #1d6f66;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
